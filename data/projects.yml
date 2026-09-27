@@ -1,4 +1,16 @@
 - date: 2026
+  name: AdivinAR
+  url: https://adivinar.app/
+  description: A reverse Akinator for famous Argentine people, where you guess the daily secret through 20 yes/no questions with group boards and streaks.
+- date: 2026
+  name: LegalCore
+  url: https://legalcore.terominds.com/
+  description: A case management system for legal teams to track lawsuits, mediations, and contraventions, with agenda, deadlines, and tasks.
+- date: 2026
+  name: Tero POS
+  url: https://pos.terominds.com/
+  description: A point-of-sale system consisting of a Kotlin Android tablet app and a React web dashboard for managing sales and inventory.
+- date: 2026
   name: TickEvent
   url: https://tickevent.ar/
   description: A ticketing system idea for Argentina focused on cleaner event sales and QR-based entry, aimed at reducing friction for organizers and attendees.
